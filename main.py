@@ -1,0 +1,6 @@
+print("Mening ismim Saidakbar")
+print(97+128)
+print("Yoshim","16 da","tug\'ilgan yilim","2013",sep="@@&&")
+print("Bu keyingi \n qatorga o\'tadi")
+print("Salom", end=" ")
+print("Mening ismim Saidakbar")
